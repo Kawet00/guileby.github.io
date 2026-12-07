@@ -213,6 +213,11 @@ a.project__link:hover{border-color:var(--brand);color:var(--brand);background:rg
 .subtl__item{position:relative;padding:.85rem .95rem;border-radius:10px;
   background:var(--surface);border:1px solid var(--line)}
 .subtl__item--soon{border-style:dashed;opacity:.92}
+.subtl__item--search{opacity:1;border-color:rgba(168,179,136,.45)}
+.subtl__item--search p b{color:var(--text)}
+.subtl__cta{display:inline-block;margin-top:.7rem;font-size:.82rem;font-weight:700;color:#2a1606;
+  background:var(--grad);padding:.4rem .9rem;border-radius:999px;transition:.2s}
+.subtl__cta:hover{transform:translateY(-2px)}
 .subtl__date{display:inline-block;font-size:.7rem;font-weight:700;color:var(--brand-2);
   background:rgba(168,179,136,.12);padding:.2rem .6rem;border-radius:999px;margin-bottom:.45rem}
 .subtl__item h4{font-family:'Space Grotesk';font-size:.98rem;margin:0 0 .3rem;color:var(--text)}
@@ -268,6 +273,17 @@ a.project__link:hover{border-color:var(--brand);color:var(--brand);background:rg
 .vcard p{color:var(--muted);font-size:.9rem}
 .vcard p b{color:var(--text)}
 .vcard__src{margin-top:auto;font-size:.75rem;color:var(--brand)}
+.vcard__meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.vcard__meta .vcard__cat{align-self:auto}
+.vcard__date{font-size:.72rem;font-weight:700;color:var(--brand);white-space:nowrap}
+.vcard__date--ref{color:var(--muted);font-weight:600;border:1px dashed var(--line);padding:.1rem .5rem;border-radius:999px}
+.vcard--new{border-color:rgba(224,164,88,.3);background:linear-gradient(160deg,rgba(224,164,88,.07),var(--surface) 55%)}
+.vcard__take{font-size:.82rem!important;color:var(--text)!important;padding:.55rem .7rem;border-radius:10px;
+  background:rgba(168,179,136,.08);border-left:3px solid var(--brand-2)}
+.veille__bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.8rem;margin-bottom:1.5rem}
+.veille__bar .veille__filters{margin-bottom:0}
+.veille__updated{font-size:.82rem;color:var(--muted)}
+.veille__updated b{color:var(--text)}
 .veille__sources{margin-top:2.2rem;padding:1.4rem;border-radius:var(--radius);
   background:rgba(224,164,88,.06);border:1px solid rgba(224,164,88,.2)}
 .veille__sources h3{font-size:1.05rem;margin-bottom:.9rem}
