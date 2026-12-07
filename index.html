@@ -39,7 +39,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=4" />
+  <link rel="stylesheet" href="css/style.css?v=5" />
 
   <!-- JSON-LD: Person -->
   <script type="application/ld+json">
@@ -516,57 +516,31 @@
         </div>
       </div>
 
-      <!-- Sujet mis en avant pour l'oral : à remplacer quand une actualité plus récente s'y prête. -->
-      <article class="oral" aria-labelledby="oralTitle">
-        <div class="oral__head">
-          <span class="oral__badge">🎤 Sujet pour l'oral</span>
-          <time class="oral__date">26 – 30 novembre 2026</time>
+      <!-- Dernier article trouvé : à remplacer à chaque nouvelle lecture marquante. -->
+      <article class="latest" aria-labelledby="latestTitle">
+        <div class="latest__head">
+          <span class="latest__badge">📰 Dernier article trouvé</span>
+          <span class="latest__date"><time datetime="2026-12-01">1<sup>er</sup> décembre 2026</time> · Next</span>
         </div>
-        <h3 id="oralTitle">MATCH Act&nbsp;: les États-Unis veulent contrôler les ventes de machines ASML à la Chine</h3>
-        <p class="oral__lead">
-          Un projet de loi américain, le <b>MATCH Act</b>, obligerait les alliés des États-Unis (Pays-Bas, Japon…)
-          à durcir leurs contrôles à l'export vers la Chine, sous peine de restrictions imposées directement par
-          Washington. Il vise surtout les machines de lithographie <b>DUV à immersion</b> du néerlandais
-          <b>ASML</b>, ainsi que leur <b>maintenance</b> et leurs mises à jour logicielles dans certaines usines
-          chinoises. Les Pays-Bas et la Commission européenne s'y opposent au nom de leur souveraineté.
+        <h3 id="latestTitle">ASML au cœur de tensions commerciales entre les États-Unis et l'Europe</h3>
+        <p class="latest__lead">
+          Un projet de loi américain, le <b>MATCH Act</b>, déposé en avril 2026 par des élus des deux partis,
+          donnerait à Washington le dernier mot sur ce que les industriels européens des semi-conducteurs
+          peuvent <b>vendre et entretenir en Chine</b>. Le néerlandais <b>ASML</b>, dont les machines EUV sont déjà
+          interdites en Chine, serait directement touché. Les Pays-Bas s'y opposent et, le 30 novembre, le sujet
+          est devenu européen lors d'une réunion des ministres du Commerce de l'UE. Le texte n'est pas encore adopté&nbsp;:
+          il pourrait être rattaché au budget annuel de la défense américain (NDAA).
         </p>
 
-        <div class="oral__cols">
-          <section>
-            <h4>📌 Les chiffres clés</h4>
-            <ul class="oral__facts">
-              <li><b>≈ 20 %</b><span>du chiffre d'affaires d'ASML vient de Chine</span></li>
-              <li><b>≈ −10 %</b><span>de chiffre d'affaires pour ASML en 2028 si la loi s'applique (analystes de JPMorgan)</span></li>
-              <li><b>Mi-décembre</b><span>vote attendu au Congrès, rattaché au budget de la défense américain</span></li>
-            </ul>
-          </section>
+        <ul class="latest__facts">
+          <li><b>150 jours</b><span>laissés aux alliés (Pays-Bas, Japon) pour aligner leurs restrictions sur celles des États-Unis, sinon Washington les impose</span></li>
+          <li><b>33&nbsp;%</b><span>des ventes de machines d'ASML réalisées en Chine en 2025, son premier marché</span></li>
+          <li><b>32,7&nbsp;Md€</b><span>de chiffre d'affaires pour ASML en 2025</span></li>
+        </ul>
 
-          <section>
-            <h4>🗂️ Plan proposé</h4>
-            <ol class="oral__plan">
-              <li><b>Contexte&nbsp;:</b> ASML, seul fabricant de machines EUV, au cœur de la production mondiale de puces.</li>
-              <li><b>Le projet de loi&nbsp;:</b> ce qu'il interdit (ventes DUV, maintenance, mises à jour) et ses effets sur ASML.</li>
-              <li><b>La réponse européenne&nbsp;:</b> souveraineté, outils possibles de l'UE, puis mon avis.</li>
-            </ol>
-          </section>
+        <p class="latest__take">💡 Ce que j'en retiens&nbsp;: contrôler la <b>maintenance</b> d'une machine déjà installée est un levier aussi fort qu'en interdire la vente, comme pour le support et les mises à jour d'un parc informatique.</p>
 
-          <section>
-            <h4>❓ Questions possibles du jury</h4>
-            <ul class="oral__qa">
-              <li><b>Pourquoi viser la maintenance&nbsp;?</b> Sans entretien ni mises à jour logicielles, une machine installée finit par ne plus pouvoir produire&nbsp;: c'est un levier aussi fort que l'interdiction de vente.</li>
-              <li><b>Quel lien avec le SISR&nbsp;?</b> Comme pour un parc informatique, le contrôle des mises à jour et du support d'un équipement décide de sa durée de vie et de sa sécurité.</li>
-              <li><b>Est-ce déjà en vigueur&nbsp;?</b> Non&nbsp;: c'est un projet de loi, dont le contenu final reste incertain.</li>
-            </ul>
-          </section>
-        </div>
-
-        <div class="oral__links">
-          <span>Articles à lire&nbsp;:</span>
-          <a href="https://nltimes.nl/2026/11/26/netherlands-draws-line-us-plan-restrict-asml-exports-china" target="_blank" rel="noopener">NL Times · 26/11 ↗</a>
-          <a href="https://www.trendforce.com/news/2026/11/27/news-netherlands-opposes-match-acts-tighter-curbs-on-asmls-china-sales-eyes-eu-countermeasures/" target="_blank" rel="noopener">TrendForce · 27/11 ↗</a>
-          <a href="https://euperspectives.eu/2026/11/us-chip-export-controls-european-companies-china-asml-netherlands/" target="_blank" rel="noopener">EU Perspectives · 27/11 ↗</a>
-          <a href="https://nltimes.nl/2026/11/30/analysts-asml-revenue-fall-10-percent-due-us-match-act" target="_blank" rel="noopener">NL Times · 30/11 ↗</a>
-        </div>
+        <a class="latest__link" href="https://next.ink/271161/asml-au-coeur-de-tensions-commerciales-entre-les-etats-unis-et-leurope/" target="_blank" rel="noopener">Lire l'article sur Next ↗</a>
       </article>
 
       <div class="veille__bar">
@@ -799,6 +773,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=4"></script>
+  <script src="js/main.js?v=5"></script>
 </body>
 </html>
