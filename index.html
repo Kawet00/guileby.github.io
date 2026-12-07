@@ -39,7 +39,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=3" />
+  <link rel="stylesheet" href="css/style.css?v=4" />
 
   <!-- JSON-LD: Person -->
   <script type="application/ld+json">
@@ -536,7 +536,7 @@
           <h3>Failles dans la puce TPM des processeurs</h3>
           <p>Deux failles (<b>CVE-2026-6726</b> et <b>CVE-2026-6727</b>) touchent le TPM intégré au processeur (fTPM 2.0), qui protège notamment les clés BitLocker et l'intégrité du démarrage. Sont concernés les processeurs <b>AMD Zen</b> (Ryzen 1000 à 9000) et <b>Intel</b> jusqu'aux Core Ultra 200.</p>
           <p class="vcard__take">💡 Côté admin&nbsp;: il faut un accès local privilégié pour l'exploiter, mais les correctifs arrivent via les <b>mises à jour BIOS</b> des fabricants, à suivre et déployer sur le parc.</p>
-          <span class="vcard__src">Source&nbsp;: heise online</span>
+          <div class="vcard__foot"><span class="vcard__src">Source&nbsp;: heise online</span><a class="vcard__link" href="https://www.heise.de/en/news/The-security-co-processor-in-many-CPUs-is-insecure-11411956.html" target="_blank" rel="noopener">Lire l'article ↗</a></div>
         </article>
 
         <article class="vcard vcard--new" data-cat="secu">
@@ -544,7 +544,7 @@
           <h3>Spectre revient&nbsp;: « Interrupt Injection »</h3>
           <p>Comme Spectre en 2018, cette attaque exploite les optimisations du processeur. Des chercheurs du <b>MIT</b> ont montré qu'un programme sans privilèges peut contourner les protections Spectre v2 en déclenchant une interruption au bon moment, et lire la mémoire du noyau Linux. AMD indique que les processeurs <b>Zen 1 à Zen 4</b> sont concernés.</p>
           <p class="vcard__take">💡 Correctif&nbsp;: un patch du noyau Linux, livré avec les mises à jour normales du système.</p>
-          <span class="vcard__src">Source&nbsp;: The Hacker News, bulletin AMD</span>
+          <div class="vcard__foot"><span class="vcard__src">Source&nbsp;: The Hacker News</span><a class="vcard__link" href="https://thehackernews.com/2026/08/new-interrupt-injection-attack-can.html" target="_blank" rel="noopener">Lire l'article ↗</a></div>
         </article>
 
         <article class="vcard vcard--new" data-cat="ia">
@@ -552,7 +552,7 @@
           <h3>L'IA provoque une pénurie de mémoire</h3>
           <p>Les datacenters d'IA absorbent une grande partie de la production de mémoire. Selon <b>J.P. Morgan</b>, les prix de la <b>DRAM</b> auront augmenté d'environ 400&nbsp;% entre début 2024 et fin 2026, et la pénurie pourrait mettre des années à se résorber.</p>
           <p class="vcard__take">💡 Impact concret&nbsp;: PC, serveurs et barrettes de RAM plus chers, à anticiper dans le budget d'un parc informatique.</p>
-          <span class="vcard__src">Source&nbsp;: J.P. Morgan Global Research</span>
+          <div class="vcard__foot"><span class="vcard__src">Source&nbsp;: J.P. Morgan Global Research</span><a class="vcard__link" href="https://www.jpmorgan.com/insights/global-research/artificial-intelligence/dram-memory-shortage-from-ai" target="_blank" rel="noopener">Lire l'article ↗</a></div>
         </article>
 
         <article class="vcard vcard--new" data-cat="geo">
@@ -560,42 +560,42 @@
           <h3>L'Europe propose un Chips Act 2.0</h3>
           <p>Le <b>3 juin 2026</b>, la Commission européenne a proposé un Chips Act 2.0 qui prolonge le premier Chips Act (2023). Objectif&nbsp;: réduire les dépendances stratégiques de l'Europe et développer la production de puces avancées sur son sol. En France, Crolles (STMicroelectronics) et le CEA-Leti à Grenoble sont des sites clés.</p>
           <p class="vcard__take">💡 Où en est-on&nbsp;: le texte est en discussion au Parlement européen et au Conseil.</p>
-          <span class="vcard__src">Source&nbsp;: Commission européenne</span>
+          <div class="vcard__foot"><span class="vcard__src">Source&nbsp;: Commission européenne</span><a class="vcard__link" href="https://digital-strategy.ec.europa.eu/en/library/proposal-chips-act-20" target="_blank" rel="noopener">Lire la proposition ↗</a></div>
         </article>
 
         <article class="vcard vcard--new" data-cat="fab">
           <div class="vcard__meta"><span class="vcard__cat">Fabrication</span><time class="vcard__date">Janv. 2026</time></div>
           <h3>Le 2&nbsp;nm arrive dans nos machines</h3>
           <p><b>TSMC</b> produit en volume son procédé 2&nbsp;nm (N2) depuis fin 2025, avec ses premiers transistors <b>GAA « nanosheet »</b>, qui remplacent le FinFET. Chez <b>Intel</b>, les processeurs Core Ultra série 3 (Panther Lake), gravés en Intel 18A, sont arrivés dans les PC portables début 2026.</p>
-          <span class="vcard__src">Source&nbsp;: eeNews Europe, Intel</span>
+          <div class="vcard__foot"><span class="vcard__src">Source&nbsp;: eeNews Europe</span><a class="vcard__link" href="https://www.eenewseurope.com/en/2nm-chip-ramp-tsmc-volume-production/" target="_blank" rel="noopener">Lire l'article ↗</a></div>
         </article>
 
         <article class="vcard" data-cat="fab">
           <div class="vcard__meta"><span class="vcard__cat">Fabrication</span><span class="vcard__date vcard__date--ref">Repère</span></div>
           <h3>Lithographie EUV High-NA</h3>
           <p>Le néerlandais <b>ASML</b> est le seul fournisseur mondial de machines de lithographie EUV. Sa génération High-NA, livrée d'abord à Intel fin 2023, doit permettre de graver des motifs encore plus fins.</p>
-          <span class="vcard__src">Source&nbsp;: ASML, imec</span>
+          <div class="vcard__foot"><span class="vcard__src">Source&nbsp;: ASML</span><a class="vcard__link" href="https://www.asml.com/en/products/euv-lithography-systems" target="_blank" rel="noopener">En savoir plus ↗</a></div>
         </article>
 
         <article class="vcard" data-cat="fab">
           <div class="vcard__meta"><span class="vcard__cat">Fabrication</span><span class="vcard__date vcard__date--ref">Repère</span></div>
           <h3>Chiplets &amp; packaging avancé</h3>
           <p>Plutôt qu'une seule grande puce, on assemble plusieurs « chiplets » dans un même boîtier (AMD Ryzen/EPYC, packaging CoWoS de TSMC). Le standard ouvert <b>UCIe</b> vise à les rendre interopérables.</p>
-          <span class="vcard__src">Source&nbsp;: SemiAnalysis, UCIe Consortium</span>
+          <div class="vcard__foot"><span class="vcard__src">Source&nbsp;: UCIe Consortium</span><a class="vcard__link" href="https://www.uciexpress.org/" target="_blank" rel="noopener">En savoir plus ↗</a></div>
         </article>
 
         <article class="vcard" data-cat="geo">
           <div class="vcard__meta"><span class="vcard__cat">Géopolitique</span><span class="vcard__date vcard__date--ref">Repère</span></div>
           <h3>Taïwan, États-Unis, Chine</h3>
           <p>La majorité des puces les plus avancées sont produites à Taïwan par TSMC. Les États-Unis relocalisent une partie de la production (CHIPS and Science Act, 2022) et limitent l'export de technologies vers la Chine.</p>
-          <span class="vcard__src">Source&nbsp;: Le Monde Informatique, Next</span>
+          <div class="vcard__foot"><span class="vcard__src">Source&nbsp;: Wikipédia</span><a class="vcard__link" href="https://fr.wikipedia.org/wiki/CHIPS_and_Science_Act" target="_blank" rel="noopener">En savoir plus ↗</a></div>
         </article>
 
         <article class="vcard" data-cat="ia">
           <div class="vcard__meta"><span class="vcard__cat">IA</span><span class="vcard__date vcard__date--ref">Repère</span></div>
           <h3>Des puces dédiées à l'IA</h3>
           <p>GPU (NVIDIA, AMD), TPU (Google) et NPU intégrés aux processeurs de PC&nbsp;: l'IA pousse vers des puces spécialisées, avec un défi majeur sur la consommation électrique des datacenters.</p>
-          <span class="vcard__src">Source&nbsp;: IEEE Spectrum, Tom's Hardware</span>
+          <div class="vcard__foot"><span class="vcard__src">Source&nbsp;: IEEE Spectrum</span><a class="vcard__link" href="https://spectrum.ieee.org/topic/semiconductors/" target="_blank" rel="noopener">En savoir plus ↗</a></div>
         </article>
       </div>
 
@@ -746,6 +746,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=3"></script>
+  <script src="js/main.js?v=4"></script>
 </body>
 </html>

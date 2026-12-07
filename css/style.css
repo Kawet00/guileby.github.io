@@ -273,6 +273,12 @@ a.project__link:hover{border-color:var(--brand);color:var(--brand);background:rg
 .vcard p{color:var(--muted);font-size:.9rem}
 .vcard p b{color:var(--text)}
 .vcard__src{margin-top:auto;font-size:.75rem;color:var(--brand)}
+.vcard__foot{margin-top:auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;
+  padding-top:.7rem;border-top:1px dashed var(--line)}
+.vcard__foot .vcard__src{margin-top:0;color:var(--muted)}
+.vcard__link{font-size:.78rem;font-weight:700;color:var(--brand);padding:.3rem .75rem;border-radius:999px;
+  border:1px solid rgba(224,164,88,.35);transition:.2s;white-space:nowrap}
+.vcard__link:hover{background:rgba(224,164,88,.12);border-color:var(--brand)}
 .vcard__meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem}
 .vcard__meta .vcard__cat{align-self:auto}
 .vcard__date{font-size:.72rem;font-weight:700;color:var(--brand);white-space:nowrap}
